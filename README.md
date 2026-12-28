@@ -2,6 +2,10 @@
 
 A project portfolio built entirely in Microsoft Excel to showcase my data analysis work and Excel skills.
 
+![Excel Portfolio](Excel%20Portfolio%20Display.png)
+
+![Portfolio in Excel](Portfolio%20Projects-Excel%20Mode%20Display.png)
+
 ## What this shows
 - Professional formatting, layout and dashboard design in Excel
 - Structured project table with filters
